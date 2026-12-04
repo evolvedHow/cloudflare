@@ -1,36 +1,17 @@
 {
-  "/app": {
-    "type": "github",
-    "owner": "evolvedhow"
-  },
   "/tax": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "tax-talaivaa"
+    "main_url": "https://claritypath-us.github.io/tax-talaivaa/"
   },
   "/family": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "kula"
+    "main_url": "https://claritypath-us.github.io/kula/"
   },
-  "/elections": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "ga-election-explorer"
+  "/roth": {
+    "main_url": "https://claritypath-us.github.io/roth-talaivaa/"
   },
-  "/tax-talaivaa": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "tax-talaivaa"
+  "/yuktiai": {
+    "main_url": "https://claritypath-us.github.io/yuktiai/"
   },
-  "/kula": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "kula"
-  },
-  "/ga-election-explorer": {
-    "type": "github",
-    "owner": "evolvedhow",
-    "repo": "ga-election-explorer"
+  "/luxmily": {
+    "main_url": "https://claritypath-us.github.io/luxmily/"
   }
 }
