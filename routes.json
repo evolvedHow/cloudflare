@@ -1,17 +1,25 @@
 {
-  "/tax": {
-    "main_url": "https://claritypath-us.github.io/tax-talaivaa/"
+  "/taxflow": {
+    "main_url": "https://claritypath-us.github.io/taxflow",
+    "aliases": ["/tax"]
   },
   "/family": {
-    "main_url": "https://claritypath-us.github.io/kula/"
-  },
-  "/roth": {
-    "main_url": "https://claritypath-us.github.io/roth-talaivaa/"
+    "main_url": "https://claritypath-us.github.io/kula/",
+    "aliases": ["/peru-iyers", "/kula"]
   },
   "/yuktiai": {
-    "main_url": "https://claritypath-us.github.io/yuktiai/"
+    "main_url": "https://claritypath-us.github.io/yuktiai/",
+    "aliases": ["/debate"]
   },
   "/luxmily": {
     "main_url": "https://claritypath-us.github.io/luxmily/"
+  },
+  "/surya-vadyaar": {
+    "main_url": "https://claritypath-us.github.io/surya-vadyaar/",
+    "aliases": ["/vadyaar"]
+  },
+  "/civicdna": {
+    "main_url": "https://claritypath-us.github.io/civicdna",
+    "aliases": ["dna", "civic"]
   }
 }

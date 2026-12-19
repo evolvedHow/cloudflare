@@ -2,13 +2,38 @@ import routes from "../routes.json";
 
 const MAIN_SITE = "https://www.claritypath.us";
 
-// Longest matching prefix wins, so "/app/tax-talaivaa" beats "/app".
+/**
+ * Normalize a route path: ensure a leading "/" and drop any trailing "/".
+ * @param {string} path - Raw path from routes.json (e.g. "kula", "/kula/").
+ * @returns {string} Normalized path (e.g. "/kula").
+ */
+function normalizePath(path) {
+  const withSlash = path.startsWith("/") ? path : `/${path}`;
+  return withSlash.length > 1 ? withSlash.replace(/\/+$/, "") : withSlash;
+}
+
+/**
+ * Flatten routes.json into [prefix, dest] pairs, expanding each entry's
+ * "aliases" so every alias proxies to the same destination as its main key.
+ * Sorted longest-first so the most specific prefix wins.
+ * @type {Array<[string, {main_url: string, backup_url?: string, aliases?: string[]}]>}
+ */
+const ROUTE_TABLE = Object.entries(routes)
+  .flatMap(([prefix, dest]) =>
+    [prefix, ...(dest.aliases ?? [])].map((p) => [normalizePath(p), dest])
+  )
+  .sort((a, b) => b[0].length - a[0].length);
+
+/**
+ * Find the route whose prefix (or alias) matches the request path.
+ * Longest matching prefix wins, so "/app/tax-talaivaa" beats "/app".
+ * @param {string} pathname - Request URL pathname.
+ * @returns {[string, object] | undefined} Matched [prefix, dest] pair.
+ */
 function findRoute(pathname) {
-  return Object.entries(routes)
-    .sort((a, b) => b[0].length - a[0].length)
-    .find(
-      ([prefix]) => pathname === prefix || pathname.startsWith(prefix + "/")
-    );
+  return ROUTE_TABLE.find(
+    ([prefix]) => pathname === prefix || pathname.startsWith(prefix + "/")
+  );
 }
 
 // Helper to proxy a request to a target base URL and rewrite relative redirects
