@@ -1,15 +1,15 @@
 import routes from "../routes.json";
 
-const MAIN_SITE = "https://www.claritypath.us";
-
 /**
  * Normalize a route path: ensure a leading "/" and drop any trailing "/".
+ * The homepage route "/" becomes "", which matches any path; being the shortest
+ * prefix, it is only used when no other route matches.
  * @param {string} path - Raw path from routes.json (e.g. "kula", "/kula/").
  * @returns {string} Normalized path (e.g. "/kula").
  */
 function normalizePath(path) {
   const withSlash = path.startsWith("/") ? path : `/${path}`;
-  return withSlash.length > 1 ? withSlash.replace(/\/+$/, "") : withSlash;
+  return withSlash.replace(/\/+$/, "");
 }
 
 /**
@@ -87,11 +87,6 @@ export default {
   async fetch(request) {
     const url = new URL(request.url);
     const pathname = url.pathname;
-
-    // Main Google Site
-    if (pathname === "/") {
-      return Response.redirect(MAIN_SITE, 302);
-    }
 
     const match = findRoute(pathname);
     if (!match) {

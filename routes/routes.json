@@ -1,4 +1,8 @@
 {
+  "/home": {
+    "main_url": "https://namba-claritypath.info-claritypath.workers.dev",
+    "aliases": ["/", "/index"]
+  },
   "/taxflow": {
     "main_url": "https://claritypath-us.github.io/taxflow",
     "aliases": ["/tax"]
@@ -21,5 +25,9 @@
   "/civicdna": {
     "main_url": "https://claritypath-us.github.io/civicdna",
     "aliases": ["dna", "civic"]
+  },
+  "/dowhen": {
+    "main_url": "https://claritypath-us.github.io/dowhen",
+    "aliases": ["whenisgood", "goodtimes"]
   }
 }

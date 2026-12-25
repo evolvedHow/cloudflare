@@ -1,0 +1,12 @@
+name = "app-claritypath-proxy"
+account_id = "f651a0ab424d6d3941e49d5792aab050"
+main = "src/index.js"
+compatibility_date = "2026-11-25"
+# Lets routes.json point at other workers.dev Workers in this account (avoids error 1042)
+compatibility_flags = ["global_fetch_strictly_public"]
+
+workers_dev = true
+
+[[routes]]
+pattern = "claritypath.us/*"
+zone_name = "claritypath.us"
