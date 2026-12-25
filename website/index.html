@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClarityPath</title>
+<style>
+:root{
+  --bg:#FAFBF8; --surface:#F1F4EE; --ink:#16201A; --muted:#5B6B60; --line:#DDE4DA;
+  --accent:#2F5D3F; --accent-2:#7FA287; --accent-soft:#E3ECE2;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1410; --surface:#151D17; --ink:#E8EEE8; --muted:#9AAA9E; --line:#26322A;
+    --accent:#9CC5A4; --accent-2:#5E8A68; --accent-soft:#1B2A20;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1410; --surface:#151D17; --ink:#E8EEE8; --muted:#9AAA9E; --line:#26322A;
+  --accent:#9CC5A4; --accent-2:#5E8A68; --accent-soft:#1B2A20;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+</style>
+</head>
+<body>
+
+<header>
+  <nav style="max-width:1080px;margin:0 auto;padding:22px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="#top" style="text-decoration:none;display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-0.01em;font-size:18px">
+      <span aria-hidden="true" style="display:inline-block;width:22px;height:22px;border-radius:50%;border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 11px var(--accent)"></span>
+      clarity<span style="color:var(--accent)">Path</span>
+    </a>
+    <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:15px;color:var(--muted)">
+      <a href="#work" style="text-decoration:none">Work</a>
+      <a href="#about" style="text-decoration:none">About</a>
+      <a href="#giving" style="text-decoration:none">Giving</a>
+      <a href="#freeware" style="text-decoration:none">Freeware</a>
+      <a href="#dev" style="text-decoration:none">.dev</a>
+      <a href="#contact" style="text-decoration:none;color:var(--accent);font-weight:600">Contact</a>
+    </div>
+  </nav>
+  <div id="top" style="max-width:1080px;margin:0 auto;padding:88px 16px 80px">
+    <p style="margin:0 0 20px;font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent)">Tech strategy · Data science · Supply chain</p>
+    <h1 style="margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(40px,8vw,84px);line-height:1.04;letter-spacing:-0.02em;max-width:14ch">Clarity over chaos, with&nbsp;data.</h1>
+    <p style="margin:28px 0 0;max-width:60ch;font-size:clamp(17px,2.2vw,20px);color:var(--muted)">True competitive advantage is not found in the abundance of possibilities available to you, but in the precision with which you identify and select the single, optimal path forward.</p>
+    <div style="margin-top:40px;display:flex;gap:14px;flex-wrap:wrap">
+      <a href="#contact" style="text-decoration:none;background:var(--accent);color:var(--bg);padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px">Start a conversation</a>
+      <a href="#work" style="text-decoration:none;border:1px solid var(--line);padding:12px 22px;border-radius:999px;font-size:15px">See the work &darr;</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.band{border-top:1px solid var(--line)}
+.wrap{max-width:1080px;margin:0 auto;padding:88px 16px}
+.eyebrow{margin:0 0 14px;font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent)}
+.h2{margin:0 0 20px;font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-0.015em;max-width:22ch}
+.lede{margin:0 0 48px;max-width:62ch;color:var(--muted);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card{background:var(--bg);padding:32px 28px}
+.card h3{margin:0 0 6px;font-size:20px;font-weight:600;letter-spacing:-0.01em}
+.card .num{font-family:var(--serif);color:var(--accent-2);font-size:15px}
+.card ul{list-style:none;padding:0;margin:20px 0 0}
+.card li{padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted)}
+</style>
+<section id="work" class="band">
+  <div class="wrap">
+    <p class="eyebrow">What we do</p>
+    <h2 class="h2">What does good look like&hellip; for you?</h2>
+    <p class="lede">ClarityPath, LLC offers a pragmatic way forward to making the best decision with the data available. We bring a hypothesis-led approach, backed by experience and paired with data, to get an objective answer to that question.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>Tech Strategy</h3>
+        <ul>
+          <li>Systems portfolio optimization</li>
+          <li>Package selection</li>
+          <li>Digital decoupling approaches</li>
+          <li>Operating model for IT and CoEs</li>
+          <li>API strategy &amp; systems integration</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>Data Science</h3>
+        <ul>
+          <li>Unified data platforms</li>
+          <li>Recommendation engines</li>
+          <li>Discrete event simulations</li>
+          <li>Custom AI solutions</li>
+          <li>Agentic solutions</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Supply Chain</h3>
+        <ul>
+          <li>Control tower approaches</li>
+          <li>Value-chain transformations</li>
+          <li>Single view of inventory</li>
+          <li>Inventory flow optimization</li>
+          <li>Dynamic order sourcing</li>
+          <li>On-shelf availability optimization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px;align-items:start}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:24px}}
+.stat{font-family:var(--serif);font-size:clamp(64px,10vw,112px);line-height:1;color:var(--accent);letter-spacing:-0.03em}
+</style>
+<section id="about" class="band" style="background:var(--surface)">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">About</p>
+      <div class="stat">35+</div>
+      <p style="margin:8px 0 0;color:var(--muted);font-size:15px">years of retail &amp; supply chain IT leadership</p>
+    </div>
+    <div>
+      <h2 class="h2">Vish Ganapathy</h2>
+      <p style="margin:0 0 16px;font-size:18px">I help retail, wholesale and supply-chain organizations turn complex technology landscapes into measurable business growth.</p>
+      <p style="margin:0;color:var(--muted)">My consulting practice bridges the gap between raw data and executive strategy, so your tech investments drive profitable, data-backed decisions.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.feature{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}
+@media (max-width:760px){.feature{grid-template-columns:1fr;gap:28px}}
+.panel{border:1px solid var(--line);border-radius:18px;padding:32px;background:var(--surface)}
+.panel h3{margin:0 0 10px;font-size:20px}
+.panel p{margin:0 0 20px;color:var(--muted);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tag{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.textlink{color:var(--accent);font-weight:600;text-decoration:none;font-size:15px}
+.textlink:hover{text-decoration:underline}
+</style>
+<section id="giving" class="band">
+  <div class="wrap feature">
+    <div>
+      <p class="eyebrow">Giving</p>
+      <h2 class="h2">Doing good is good for business.</h2>
+      <p style="margin:0;color:var(--muted);max-width:52ch">So we volunteer our expertise to those who need it most.</p>
+    </div>
+    <div class="panel">
+      <h3>Data science for Fair Districts GA</h3>
+      <p>ClarityPath powers the data science behind Fair Districts GA. By combining geospatial analytics, census data and official election records into advanced visualizations, we equip grassroots volunteers with the reliable insights needed to champion fair, nonpartisan voter representation across Georgia.</p>
+      <div class="tags"><span class="tag">Geospatial</span><span class="tag">Census</span><span class="tag">Election records</span></div>
+      <a class="textlink" href="http://fairdistrictsga.org/">Visit Fair Districts GA &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.proj{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--bg);transition:border-color .2s,transform .2s}
+.proj:hover{border-color:var(--accent);transform:translateY(-2px)}
+.proj strong{font-size:19px;letter-spacing:-0.01em;margin-bottom:8px}
+.proj span{color:var(--muted);font-size:15px;flex:1}
+.proj em{font-style:normal;color:var(--accent-2);font-size:13.5px;margin-top:14px}
+.proj .go{color:var(--accent);font-weight:600;font-size:14px;margin-top:16px}
+</style>
+<section id="freeware" class="band" style="background:var(--surface)">
+  <div class="wrap">
+    <p class="eyebrow">Freeware</p>
+    <h2 class="h2">A career that began at the keyboard comes full circle.</h2>
+    <p class="lede">Senior leadership shifted the daily focus away from hands-on development, but the passion for building never faded. Retirement brought the chance to write code purely for the joy of it: retirement planners, custom AI agents and experimental small language models.</p>
+    <div class="projects">
+      <a class="proj" href="https://claritypath.us/taxflow">
+        <strong>TaxFlow</strong>
+        <span>A complete tax optimizer that runs locally and keeps your personal data on your device.</span>
+        <span class="go">Open &rarr;</span>
+      </a>
+      <a class="proj" href="https://claritypath.us/yuktiai">
+        <strong>Yukti AI</strong>
+        <span>An arena where two AI agents debate a topic you choose while a third moderates. The agents are told to use real data and not make things up.</span>
+        <em>Yukti: Sanskrit for strategy, reasoning and argument.</em>
+        <span class="go">Open &rarr;</span>
+      </a>
+      <a class="proj" href="https://evolvedhow.github.io/luxmily">
+        <strong>Luxmily</strong>
+        <span>A budget allocation optimizer that spreads your available-to-spend income across spending themes, steered toward your income and ZIP code cohort with BLS and FRED data.</span>
+        <em>Named after my mother, Lakshmi, the goddess of wealth, with a modern twist.</em>
+        <span class="go">Open &rarr;</span>
+      </a>
+      <a class="proj" href="https://claritypath.us/civicdna">
+        <strong>civicDNA</strong>
+        <span>Party labels don't tell the story. Find where you stand on the issues that matter and compare yourself with other citizens and your cohort, scored by category-weighted averages.</span>
+        <span class="go">Test your civic DNA &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.repos{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.repo{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px;background:var(--bg);padding:28px}
+@media (max-width:700px){.repo{grid-template-columns:1fr;gap:10px}}
+.repo h3{margin:0;font-family:var(--mono);font-size:18px;color:var(--accent)}
+.repo .sub{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+.repo p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.clone{display:inline-block;font-family:var(--mono);font-size:13px;padding:6px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--line);text-decoration:none;overflow-wrap:anywhere}
+.clone:hover{border-color:var(--accent)}
+</style>
+<section id="dev" class="band">
+  <div class="wrap">
+    <p class="eyebrow">.dev &mdash; for developers</p>
+    <h2 class="h2">Reusable frameworks, shared.</h2>
+    <p class="lede">Volunteer work and homelab projects often call for a framework of my own. Here are the ones worth sharing.</p>
+    <div class="repos">
+      <div class="repo">
+        <div><h3>marga</h3><p class="sub">Sanskrit for path, way or road</p></div>
+        <div>
+          <p>A framework for a tailored LLM proxy. Extend it and use its built-in intelligent routing to optimize use of multiple LLM providers behind one facade, for prompt injection, embedded RAG and domain-specific tooling.</p>
+          <a class="clone" href="https://github.com/evolvedHow/marga.git">github.com/evolvedHow/marga</a>
+        </div>
+      </div>
+      <div class="repo">
+        <div><h3>rulesmith</h3><p class="sub">"Ruth," the memory and skills optimizer</p></div>
+        <div>
+          <p>Gives you full control over your agent memory and skills markdown. It analyzes repo-specific coding agent instructions and moves common ones up the chain to reduce memory bloat.</p>
+          <a class="clone" href="https://github.com/evolvedHow/rulesmith.git">github.com/evolvedHow/rulesmith</a>
+        </div>
+      </div>
+      <div class="repo">
+        <div><h3>worker-env</h3><p class="sub">Cloudflare-based secrets vault</p></div>
+        <div>
+          <p>Repos need .env files and secrets that are kept out of git but required to run. This keeps them in one Cloudflare vault, free up to 100K calls a day, so any code can fetch a secret by context and key.</p>
+          <a class="clone" href="https://github.com/evolvedHow/worker-env.git">github.com/evolvedHow/worker-env</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{text-align:center}
+.contact .h2{margin:0 auto 20px}
+.foot{max-width:1080px;margin:0 auto;padding:28px 16px 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band" style="background:var(--surface)">
+  <div class="wrap contact">
+    <p class="eyebrow">Contact</p>
+    <h2 class="h2">Have a decision that needs clarity?</h2>
+    <p style="margin:0 auto 32px;max-width:48ch;color:var(--muted)">A short conversation is usually enough to see whether there's a clear path.</p>
+    <a href="mailto:info.claritypath@gmail.com" style="text-decoration:none;background:var(--accent);color:var(--bg);padding:14px 26px;border-radius:999px;font-weight:600">info.claritypath@gmail.com</a>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>&copy; 2026 ClarityPath, LLC</span>
+  <span>Clarity over chaos, with data.</span>
+</footer>
+
+<style>
+.side{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;align-items:center;gap:18px;padding:14px 0}
+.side::before{content:"";position:absolute;top:14px;bottom:14px;left:50%;width:2px;margin-left:-1px;background:var(--line);border-radius:2px}
+.side a{position:relative;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--bg);border:2px solid var(--line);color:var(--muted);text-decoration:none;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.side a:hover,.side a:focus-visible{border-color:var(--accent);color:var(--accent);transform:scale(1.12);outline:none}
+.side a span{position:absolute;right:42px;white-space:nowrap;background:var(--ink);color:var(--bg);font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;opacity:0;pointer-events:none;transform:translateX(4px);transition:opacity .15s,transform .15s}
+.side a:hover span,.side a:focus-visible span{opacity:1;transform:none}
+#work:target ~ .side a[href="#top"],
+#about:target ~ .side a[href="#top"],
+#about:target ~ .side a[href="#work"],
+#giving:target ~ .side a[href="#top"],
+#giving:target ~ .side a[href="#work"],
+#giving:target ~ .side a[href="#about"],
+#freeware:target ~ .side a[href="#top"],
+#freeware:target ~ .side a[href="#work"],
+#freeware:target ~ .side a[href="#about"],
+#freeware:target ~ .side a[href="#giving"],
+#dev:target ~ .side a[href="#top"],
+#dev:target ~ .side a[href="#work"],
+#dev:target ~ .side a[href="#about"],
+#dev:target ~ .side a[href="#giving"],
+#dev:target ~ .side a[href="#freeware"],
+#contact:target ~ .side a[href="#top"],
+#contact:target ~ .side a[href="#work"],
+#contact:target ~ .side a[href="#about"],
+#contact:target ~ .side a[href="#giving"],
+#contact:target ~ .side a[href="#freeware"],
+#contact:target ~ .side a[href="#dev"]{border-color:var(--accent-2);color:var(--accent)}
+#work:target ~ .side a[href="#work"],
+#about:target ~ .side a[href="#about"],
+#giving:target ~ .side a[href="#giving"],
+#freeware:target ~ .side a[href="#freeware"],
+#dev:target ~ .side a[href="#dev"],
+#contact:target ~ .side a[href="#contact"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+body{padding-right:56px}
+@media (max-width:600px){.side{right:8px;gap:14px}.side a{width:26px;height:26px}.side a svg{width:13px;height:13px}body{padding-right:40px}}
+</style>
+<nav class="side" aria-label="Sections">
+  <a href="#top" aria-label="Top"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg><span>Top</span></a>
+  <a href="#work" aria-label="Work"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg><span>Work</span></a>
+  <a href="#about" aria-label="About"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>About</span></a>
+  <a href="#giving" aria-label="Giving"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Giving</span></a>
+  <a href="#freeware" aria-label="Freeware"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg><span>Freeware</span></a>
+  <a href="#dev" aria-label=".dev"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6"/><path d="M16 6l6 6-6 6"/></svg><span>.dev</span></a>
+  <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a>
+</nav>
+
+</body>
+</html>

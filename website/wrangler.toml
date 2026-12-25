@@ -1,0 +1,8 @@
+# ClarityPath homepage: static files only. Deploy from this folder.
+name = "namba-claritypath"
+account_id = "f651a0ab424d6d3941e49d5792aab050"
+compatibility_date = "2026-11-25"
+workers_dev = true
+
+[assets]
+directory = "."

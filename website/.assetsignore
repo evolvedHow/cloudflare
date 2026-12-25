@@ -1,0 +1,4 @@
+# Files in this folder that must not be served publicly
+wrangler.toml
+.assetsignore
+.wrangler
