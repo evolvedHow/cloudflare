@@ -28,6 +28,9 @@ Edit `routes/routes.json`, then deploy `routes/`. Each entry has a `main_url`,
 and optionally a `backup_url` and a list of `aliases`. Keep `aliases` inside the
 entry's own braces.
 
+The worker replaces a 404 from an app with its own text. Set `"pass_404": true` on an
+entry whose own 404s must reach the browser, such as an API.
+
 ### Add a Worker
 
 Create a folder with its own `wrangler.toml` and add it to the table above. A

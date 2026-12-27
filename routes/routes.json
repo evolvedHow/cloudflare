@@ -29,5 +29,12 @@
   "/dowhen": {
     "main_url": "https://claritypath-us.github.io/dowhen",
     "aliases": ["whenisgood", "goodtimes"]
+  },
+  "/candidatus": {
+    "main_url": "https://claritypath-us.github.io/candidatus"
+  },
+  "/candidatus/api": {
+    "main_url": "https://info-claritypath-buddhi2601--candidatus-api.us-east.modal.run/candidatus/api",
+    "pass_404": true
   }
 }

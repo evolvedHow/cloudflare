@@ -16,7 +16,7 @@ function normalizePath(path) {
  * Flatten routes.json into [prefix, dest] pairs, expanding each entry's
  * "aliases" so every alias proxies to the same destination as its main key.
  * Sorted longest-first so the most specific prefix wins.
- * @type {Array<[string, {main_url: string, backup_url?: string, aliases?: string[]}]>}
+ * @type {Array<[string, {main_url: string, backup_url?: string, aliases?: string[], pass_404?: boolean}]>}
  */
 const ROUTE_TABLE = Object.entries(routes)
   .flatMap(([prefix, dest]) =>
@@ -103,8 +103,9 @@ export default {
     try {
       const mainRes = await proxyToTarget(request, url, prefix, dest.main_url);
 
-      // If found (not 404), return it immediately
-      if (mainRes.status !== 404) {
+      // If found (not 404), return it immediately. An API's own 404s carry
+      // messages its pages need, so "pass_404" returns those too.
+      if (mainRes.status !== 404 || dest.pass_404) {
         return mainRes;
       }
     } catch (err) {
