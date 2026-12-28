@@ -46,6 +46,7 @@ Paths are relative to `~/codebox/claritypath`.
 | `luxmily-worker` | `luxmily/worker` | AI advice API for LUXMILY | `npx wrangler deploy` from `luxmily/worker` |
 | `civicdna-narrative` | `civicdna/worker` | AI narrative endpoint for CIVICDNA | `npx wrangler deploy` from `civicdna/worker` |
 | `surya-vadyaar-bot` | `surya-vadyaar/bot` | Bot for SURYA VADYAAR | `npm run bot:deploy` from `surya-vadyaar` |
+| `pong-rooms` | `pong/worker` | Online two-player rooms for PONG | `wrangler deploy` from `pong/worker` |
 | `edgevault` | `vault` (code developed in `edgevault`) | Secrets vault | `npm run deploy` from `vault` |
 
 `vault` holds real secrets. Never copy its files into this repo.
