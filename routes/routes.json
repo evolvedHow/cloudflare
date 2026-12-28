@@ -13,18 +13,18 @@
   },
   "/yuktiai": {
     "main_url": "https://claritypath-us.github.io/yuktiAI/",
-    "aliases": ["/debate"]
+    "aliases": ["/debate","/yukti","/yuktiAI"]
   },
   "/luxmily": {
     "main_url": "https://claritypath-us.github.io/luxmily/"
   },
   "/surya-vadyaar": {
     "main_url": "https://claritypath-us.github.io/surya-vadyaar/",
-    "aliases": ["/vadyaar"]
+    "aliases": ["/vadyaar","/purohit","/pundit"]
   },
   "/civicdna": {
     "main_url": "https://claritypath-us.github.io/civicdna",
-    "aliases": ["dna", "civic"]
+    "aliases": ["dna", "civic","stance"]
   },
   "/dowhen": {
     "main_url": "https://claritypath-us.github.io/dowhen",
