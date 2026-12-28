@@ -31,7 +31,8 @@
     "aliases": ["whenisgood", "goodtimes"]
   },
   "/pong": {
-    "main_url": "https://claritypath-us.github.io/pong"
+    "main_url": "https://claritypath-us.github.io/pong",
+    "aliases": ["/pickleball"]
   },
   "/candidatus": {
     "main_url": "https://claritypath-us.github.io/candidatus"
