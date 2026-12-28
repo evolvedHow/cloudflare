@@ -30,6 +30,9 @@
     "main_url": "https://claritypath-us.github.io/dowhen",
     "aliases": ["whenisgood", "goodtimes"]
   },
+  "/pong": {
+    "main_url": "https://claritypath-us.github.io/pong"
+  },
   "/candidatus": {
     "main_url": "https://claritypath-us.github.io/candidatus"
   },
